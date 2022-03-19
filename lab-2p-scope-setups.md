@@ -1,0 +1,1 @@
+![multichannel olfactometer diagram](https://docs.google.com/drawings/d/e/2PACX-1vSLrAapjW-hSJ6XepXUGE7D_cPUNl25rKbPRSOG9NkSKCf09-5G5hv_lyXhTQBYCzZ1pIxH-AyCxIlE/pub?w=960&h=720)
