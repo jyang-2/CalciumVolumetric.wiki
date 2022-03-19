@@ -1,1 +1,1 @@
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vSLrAapjW-hSJ6XepXUGE7D_cPUNl25rKbPRSOG9NkSKCf09-5G5hv_lyXhTQBYCzZ1pIxH-AyCxIlE/pub?w=960&amp;h=720">
+![](https://www.dropbox.com/s/w74twtk6rpqx3j8/2p_res_solenoid_map.png)
